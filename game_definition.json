@@ -1,0 +1,489 @@
+{
+  "id": "simple-rpg-dice",
+  "name": "Simple RPG Dice",
+  "published": true,
+  "iconData": "game-icons/simple-rpg-dice.png",
+  "elementTypes": {
+    "d2": {
+      "id": "d2",
+      "name": "d2",
+      "pluralName": "d2 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d4": {
+      "id": "d4",
+      "name": "d4",
+      "pluralName": "d4 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d6": {
+      "id": "d6",
+      "name": "d6",
+      "pluralName": "d6 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d8": {
+      "id": "d8",
+      "name": "d8",
+      "pluralName": "d8 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d10": {
+      "id": "d10",
+      "name": "d10",
+      "pluralName": "d10 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d12": {
+      "id": "d12",
+      "name": "d12",
+      "pluralName": "d12 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d20": {
+      "id": "d20",
+      "name": "d20",
+      "pluralName": "d20 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    },
+    "d100": {
+      "id": "d100",
+      "name": "d100",
+      "pluralName": "d100 rolls",
+      "isRequired": true,
+      "properties": [
+        "die"
+      ]
+    }
+  },
+  "rules": {
+    "playerCountRules": {
+      "1": {
+        "elementCounts": {
+          "d2": 1,
+          "d4": 1,
+          "d6": 1,
+          "d8": 1,
+          "d10": 1,
+          "d12": 1,
+          "d20": 1,
+          "d100": 1
+        }
+      }
+    },
+    "requiredElementTypes": [
+      "d2",
+      "d4",
+      "d6",
+      "d8",
+      "d10",
+      "d12",
+      "d20",
+      "d100"
+    ]
+  },
+  "uiSchema": {
+    "sections": [
+      {
+        "id": "d2",
+        "displayName": "d2",
+        "icon": "casino",
+        "priority": 1,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 2",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d4",
+        "displayName": "d4",
+        "icon": "casino",
+        "priority": 2,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 4",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d6",
+        "displayName": "d6",
+        "icon": "casino",
+        "priority": 3,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 6",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d8",
+        "displayName": "d8",
+        "icon": "casino",
+        "priority": 4,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 8",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d10",
+        "displayName": "d10",
+        "icon": "casino",
+        "priority": 5,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 10",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d12",
+        "displayName": "d12",
+        "icon": "casino",
+        "priority": 6,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 12",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d20",
+        "displayName": "d20",
+        "icon": "casino",
+        "priority": 7,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 20",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      },
+      {
+        "id": "d100",
+        "displayName": "d100",
+        "icon": "casino",
+        "priority": 8,
+        "showWhenEmpty": true,
+        "subtitle": "Rolls 1 to 100",
+        "displayConfig": {
+          "iconField": "die",
+          "iconMappings": {
+            "d2": {
+              "iconData": "dice/d2.png",
+              "type": "asset"
+            },
+            "d4": {
+              "iconData": "dice/d4.png",
+              "type": "asset"
+            },
+            "d6": {
+              "iconData": "dice/d6.png",
+              "type": "asset"
+            },
+            "d8": {
+              "iconData": "dice/d8.png",
+              "type": "asset"
+            },
+            "d10": {
+              "iconData": "dice/d10.png",
+              "type": "asset"
+            },
+            "d12": {
+              "iconData": "dice/d12.png",
+              "type": "asset"
+            },
+            "d20": {
+              "iconData": "dice/d20.png",
+              "type": "asset"
+            },
+            "d100": {
+              "iconData": "dice/d100.png",
+              "type": "asset"
+            }
+          }
+        }
+      }
+    ],
+    "gameSpecificSections": [
+      {
+        "id": "credits",
+        "displayName": "Credits",
+        "type": "text",
+        "content": "Dice art from game-icons.net by Delapouite and Skoll, licensed CC BY 3.0 and recoloured. The d100 pair is built from two copies of Skoll's d10.",
+        "position": "footer"
+      }
+    ],
+    "customLabels": {
+      "assembleButton": "ROLL"
+    },
+    "layoutOptions": {
+      "showItemExpansions": false,
+      "sectionStyle": "card",
+      "showSectionIcons": true,
+      "compactMode": false
+    }
+  },
+  "description": "Rolls a full set of RPG dice (d2, d4, d6, d8, d10, d12, d20 and d100) every time you assemble."
+}
