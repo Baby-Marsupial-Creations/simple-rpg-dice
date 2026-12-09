@@ -6,826 +6,826 @@
       {
         "name": "d2_1",
         "displayName": "1",
-        "die": "d2"
+        "face": "d2-1"
       },
       {
         "name": "d2_2",
         "displayName": "2",
-        "die": "d2"
+        "face": "d2-2"
       }
     ],
     "d4": [
       {
         "name": "d4_1",
         "displayName": "1",
-        "die": "d4"
+        "face": "d4-1"
       },
       {
         "name": "d4_2",
         "displayName": "2",
-        "die": "d4"
+        "face": "d4-2"
       },
       {
         "name": "d4_3",
         "displayName": "3",
-        "die": "d4"
+        "face": "d4-3"
       },
       {
         "name": "d4_4",
         "displayName": "4",
-        "die": "d4"
+        "face": "d4-4"
       }
     ],
     "d6": [
       {
         "name": "d6_1",
         "displayName": "1",
-        "die": "d6"
+        "face": "d6-1"
       },
       {
         "name": "d6_2",
         "displayName": "2",
-        "die": "d6"
+        "face": "d6-2"
       },
       {
         "name": "d6_3",
         "displayName": "3",
-        "die": "d6"
+        "face": "d6-3"
       },
       {
         "name": "d6_4",
         "displayName": "4",
-        "die": "d6"
+        "face": "d6-4"
       },
       {
         "name": "d6_5",
         "displayName": "5",
-        "die": "d6"
+        "face": "d6-5"
       },
       {
         "name": "d6_6",
         "displayName": "6",
-        "die": "d6"
+        "face": "d6-6"
       }
     ],
     "d8": [
       {
         "name": "d8_1",
         "displayName": "1",
-        "die": "d8"
+        "face": "d8-1"
       },
       {
         "name": "d8_2",
         "displayName": "2",
-        "die": "d8"
+        "face": "d8-2"
       },
       {
         "name": "d8_3",
         "displayName": "3",
-        "die": "d8"
+        "face": "d8-3"
       },
       {
         "name": "d8_4",
         "displayName": "4",
-        "die": "d8"
+        "face": "d8-4"
       },
       {
         "name": "d8_5",
         "displayName": "5",
-        "die": "d8"
+        "face": "d8-5"
       },
       {
         "name": "d8_6",
         "displayName": "6",
-        "die": "d8"
+        "face": "d8-6"
       },
       {
         "name": "d8_7",
         "displayName": "7",
-        "die": "d8"
+        "face": "d8-7"
       },
       {
         "name": "d8_8",
         "displayName": "8",
-        "die": "d8"
+        "face": "d8-8"
       }
     ],
     "d10": [
       {
         "name": "d10_1",
         "displayName": "1",
-        "die": "d10"
+        "face": "d10-1"
       },
       {
         "name": "d10_2",
         "displayName": "2",
-        "die": "d10"
+        "face": "d10-2"
       },
       {
         "name": "d10_3",
         "displayName": "3",
-        "die": "d10"
+        "face": "d10-3"
       },
       {
         "name": "d10_4",
         "displayName": "4",
-        "die": "d10"
+        "face": "d10-4"
       },
       {
         "name": "d10_5",
         "displayName": "5",
-        "die": "d10"
+        "face": "d10-5"
       },
       {
         "name": "d10_6",
         "displayName": "6",
-        "die": "d10"
+        "face": "d10-6"
       },
       {
         "name": "d10_7",
         "displayName": "7",
-        "die": "d10"
+        "face": "d10-7"
       },
       {
         "name": "d10_8",
         "displayName": "8",
-        "die": "d10"
+        "face": "d10-8"
       },
       {
         "name": "d10_9",
         "displayName": "9",
-        "die": "d10"
+        "face": "d10-9"
       },
       {
         "name": "d10_10",
         "displayName": "10",
-        "die": "d10"
+        "face": "d10-10"
       }
     ],
     "d12": [
       {
         "name": "d12_1",
         "displayName": "1",
-        "die": "d12"
+        "face": "d12-1"
       },
       {
         "name": "d12_2",
         "displayName": "2",
-        "die": "d12"
+        "face": "d12-2"
       },
       {
         "name": "d12_3",
         "displayName": "3",
-        "die": "d12"
+        "face": "d12-3"
       },
       {
         "name": "d12_4",
         "displayName": "4",
-        "die": "d12"
+        "face": "d12-4"
       },
       {
         "name": "d12_5",
         "displayName": "5",
-        "die": "d12"
+        "face": "d12-5"
       },
       {
         "name": "d12_6",
         "displayName": "6",
-        "die": "d12"
+        "face": "d12-6"
       },
       {
         "name": "d12_7",
         "displayName": "7",
-        "die": "d12"
+        "face": "d12-7"
       },
       {
         "name": "d12_8",
         "displayName": "8",
-        "die": "d12"
+        "face": "d12-8"
       },
       {
         "name": "d12_9",
         "displayName": "9",
-        "die": "d12"
+        "face": "d12-9"
       },
       {
         "name": "d12_10",
         "displayName": "10",
-        "die": "d12"
+        "face": "d12-10"
       },
       {
         "name": "d12_11",
         "displayName": "11",
-        "die": "d12"
+        "face": "d12-11"
       },
       {
         "name": "d12_12",
         "displayName": "12",
-        "die": "d12"
+        "face": "d12-12"
       }
     ],
     "d20": [
       {
         "name": "d20_1",
         "displayName": "1",
-        "die": "d20"
+        "face": "d20-1"
       },
       {
         "name": "d20_2",
         "displayName": "2",
-        "die": "d20"
+        "face": "d20-2"
       },
       {
         "name": "d20_3",
         "displayName": "3",
-        "die": "d20"
+        "face": "d20-3"
       },
       {
         "name": "d20_4",
         "displayName": "4",
-        "die": "d20"
+        "face": "d20-4"
       },
       {
         "name": "d20_5",
         "displayName": "5",
-        "die": "d20"
+        "face": "d20-5"
       },
       {
         "name": "d20_6",
         "displayName": "6",
-        "die": "d20"
+        "face": "d20-6"
       },
       {
         "name": "d20_7",
         "displayName": "7",
-        "die": "d20"
+        "face": "d20-7"
       },
       {
         "name": "d20_8",
         "displayName": "8",
-        "die": "d20"
+        "face": "d20-8"
       },
       {
         "name": "d20_9",
         "displayName": "9",
-        "die": "d20"
+        "face": "d20-9"
       },
       {
         "name": "d20_10",
         "displayName": "10",
-        "die": "d20"
+        "face": "d20-10"
       },
       {
         "name": "d20_11",
         "displayName": "11",
-        "die": "d20"
+        "face": "d20-11"
       },
       {
         "name": "d20_12",
         "displayName": "12",
-        "die": "d20"
+        "face": "d20-12"
       },
       {
         "name": "d20_13",
         "displayName": "13",
-        "die": "d20"
+        "face": "d20-13"
       },
       {
         "name": "d20_14",
         "displayName": "14",
-        "die": "d20"
+        "face": "d20-14"
       },
       {
         "name": "d20_15",
         "displayName": "15",
-        "die": "d20"
+        "face": "d20-15"
       },
       {
         "name": "d20_16",
         "displayName": "16",
-        "die": "d20"
+        "face": "d20-16"
       },
       {
         "name": "d20_17",
         "displayName": "17",
-        "die": "d20"
+        "face": "d20-17"
       },
       {
         "name": "d20_18",
         "displayName": "18",
-        "die": "d20"
+        "face": "d20-18"
       },
       {
         "name": "d20_19",
         "displayName": "19",
-        "die": "d20"
+        "face": "d20-19"
       },
       {
         "name": "d20_20",
         "displayName": "20",
-        "die": "d20"
+        "face": "d20-20"
       }
     ],
     "d100": [
       {
         "name": "d100_1",
         "displayName": "1",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_2",
         "displayName": "2",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_3",
         "displayName": "3",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_4",
         "displayName": "4",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_5",
         "displayName": "5",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_6",
         "displayName": "6",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_7",
         "displayName": "7",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_8",
         "displayName": "8",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_9",
         "displayName": "9",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_10",
         "displayName": "10",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_11",
         "displayName": "11",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_12",
         "displayName": "12",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_13",
         "displayName": "13",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_14",
         "displayName": "14",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_15",
         "displayName": "15",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_16",
         "displayName": "16",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_17",
         "displayName": "17",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_18",
         "displayName": "18",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_19",
         "displayName": "19",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_20",
         "displayName": "20",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_21",
         "displayName": "21",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_22",
         "displayName": "22",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_23",
         "displayName": "23",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_24",
         "displayName": "24",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_25",
         "displayName": "25",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_26",
         "displayName": "26",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_27",
         "displayName": "27",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_28",
         "displayName": "28",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_29",
         "displayName": "29",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_30",
         "displayName": "30",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_31",
         "displayName": "31",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_32",
         "displayName": "32",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_33",
         "displayName": "33",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_34",
         "displayName": "34",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_35",
         "displayName": "35",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_36",
         "displayName": "36",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_37",
         "displayName": "37",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_38",
         "displayName": "38",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_39",
         "displayName": "39",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_40",
         "displayName": "40",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_41",
         "displayName": "41",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_42",
         "displayName": "42",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_43",
         "displayName": "43",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_44",
         "displayName": "44",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_45",
         "displayName": "45",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_46",
         "displayName": "46",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_47",
         "displayName": "47",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_48",
         "displayName": "48",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_49",
         "displayName": "49",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_50",
         "displayName": "50",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_51",
         "displayName": "51",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_52",
         "displayName": "52",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_53",
         "displayName": "53",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_54",
         "displayName": "54",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_55",
         "displayName": "55",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_56",
         "displayName": "56",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_57",
         "displayName": "57",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_58",
         "displayName": "58",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_59",
         "displayName": "59",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_60",
         "displayName": "60",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_61",
         "displayName": "61",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_62",
         "displayName": "62",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_63",
         "displayName": "63",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_64",
         "displayName": "64",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_65",
         "displayName": "65",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_66",
         "displayName": "66",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_67",
         "displayName": "67",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_68",
         "displayName": "68",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_69",
         "displayName": "69",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_70",
         "displayName": "70",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_71",
         "displayName": "71",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_72",
         "displayName": "72",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_73",
         "displayName": "73",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_74",
         "displayName": "74",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_75",
         "displayName": "75",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_76",
         "displayName": "76",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_77",
         "displayName": "77",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_78",
         "displayName": "78",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_79",
         "displayName": "79",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_80",
         "displayName": "80",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_81",
         "displayName": "81",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_82",
         "displayName": "82",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_83",
         "displayName": "83",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_84",
         "displayName": "84",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_85",
         "displayName": "85",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_86",
         "displayName": "86",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_87",
         "displayName": "87",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_88",
         "displayName": "88",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_89",
         "displayName": "89",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_90",
         "displayName": "90",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_91",
         "displayName": "91",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_92",
         "displayName": "92",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_93",
         "displayName": "93",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_94",
         "displayName": "94",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_95",
         "displayName": "95",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_96",
         "displayName": "96",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_97",
         "displayName": "97",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_98",
         "displayName": "98",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_99",
         "displayName": "99",
-        "die": "d100"
+        "face": "d100"
       },
       {
         "name": "d100_100",
         "displayName": "100",
-        "die": "d100"
+        "face": "d100"
       }
     ]
   }

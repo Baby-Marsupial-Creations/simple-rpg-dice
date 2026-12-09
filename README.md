@@ -10,19 +10,8 @@ Each die is its own element type, and each face is an item in that type (the d10
 
 - `game_definition.json`: the element types, one draw per die, and the display.
 - `dice.json`: every face of every die.
-- `dice/`: one image per die.
+- `dice/`: one image per face of the d2 to d20, and one for the d100.
 
-## Art credits
+## Art
 
-The dice images come from [game-icons.net](https://game-icons.net), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). They were recoloured and rendered to PNG.
-
-| Die | Icon | Author |
-|-----|------|--------|
-| d2 | two-coins | Delapouite |
-| d4 | d4 | Skoll |
-| d6 | dice-six-faces-six | Delapouite |
-| d8 | dice-eight-faces-eight | Delapouite |
-| d10 | d10 | Skoll |
-| d12 | d12 | Skoll |
-| d20 | dice-twenty-faces-twenty (also the game icon) | Delapouite |
-| d100 | two copies of d10, side by side | Skoll |
+Each face of the d2 to d20 has its own image (`dice/<die>/<face>.png`), so a result shows the face that was rolled. The d100 has one image, a percentile pair of d10s (`dice/d100.png`), with the roll shown as text: 100 face images would make the game's first open much slower. The images are simple die shapes with the number, drawn for this game; no third-party art is used.

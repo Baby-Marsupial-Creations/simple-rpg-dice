@@ -10,7 +10,7 @@
       "pluralName": "d2 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d4": {
@@ -19,7 +19,7 @@
       "pluralName": "d4 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d6": {
@@ -28,7 +28,7 @@
       "pluralName": "d6 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d8": {
@@ -37,7 +37,7 @@
       "pluralName": "d8 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d10": {
@@ -46,7 +46,7 @@
       "pluralName": "d10 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d12": {
@@ -55,7 +55,7 @@
       "pluralName": "d12 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d20": {
@@ -64,7 +64,7 @@
       "pluralName": "d20 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     },
     "d100": {
@@ -73,7 +73,7 @@
       "pluralName": "d100 rolls",
       "isRequired": true,
       "properties": [
-        "die"
+        "face"
       ]
     }
   },
@@ -113,38 +113,14 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 2",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d2-1": {
+              "iconData": "dice/d2/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
-              "type": "asset"
-            },
-            "d6": {
-              "iconData": "dice/d6.png",
-              "type": "asset"
-            },
-            "d8": {
-              "iconData": "dice/d8.png",
-              "type": "asset"
-            },
-            "d10": {
-              "iconData": "dice/d10.png",
-              "type": "asset"
-            },
-            "d12": {
-              "iconData": "dice/d12.png",
-              "type": "asset"
-            },
-            "d20": {
-              "iconData": "dice/d20.png",
-              "type": "asset"
-            },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d2-2": {
+              "iconData": "dice/d2/2.png",
               "type": "asset"
             }
           }
@@ -159,38 +135,22 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 4",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d4-1": {
+              "iconData": "dice/d4/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
+            "d4-2": {
+              "iconData": "dice/d4/2.png",
               "type": "asset"
             },
-            "d6": {
-              "iconData": "dice/d6.png",
+            "d4-3": {
+              "iconData": "dice/d4/3.png",
               "type": "asset"
             },
-            "d8": {
-              "iconData": "dice/d8.png",
-              "type": "asset"
-            },
-            "d10": {
-              "iconData": "dice/d10.png",
-              "type": "asset"
-            },
-            "d12": {
-              "iconData": "dice/d12.png",
-              "type": "asset"
-            },
-            "d20": {
-              "iconData": "dice/d20.png",
-              "type": "asset"
-            },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d4-4": {
+              "iconData": "dice/d4/4.png",
               "type": "asset"
             }
           }
@@ -205,38 +165,30 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 6",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d6-1": {
+              "iconData": "dice/d6/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
+            "d6-2": {
+              "iconData": "dice/d6/2.png",
               "type": "asset"
             },
-            "d6": {
-              "iconData": "dice/d6.png",
+            "d6-3": {
+              "iconData": "dice/d6/3.png",
               "type": "asset"
             },
-            "d8": {
-              "iconData": "dice/d8.png",
+            "d6-4": {
+              "iconData": "dice/d6/4.png",
               "type": "asset"
             },
-            "d10": {
-              "iconData": "dice/d10.png",
+            "d6-5": {
+              "iconData": "dice/d6/5.png",
               "type": "asset"
             },
-            "d12": {
-              "iconData": "dice/d12.png",
-              "type": "asset"
-            },
-            "d20": {
-              "iconData": "dice/d20.png",
-              "type": "asset"
-            },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d6-6": {
+              "iconData": "dice/d6/6.png",
               "type": "asset"
             }
           }
@@ -251,38 +203,38 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 8",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d8-1": {
+              "iconData": "dice/d8/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
+            "d8-2": {
+              "iconData": "dice/d8/2.png",
               "type": "asset"
             },
-            "d6": {
-              "iconData": "dice/d6.png",
+            "d8-3": {
+              "iconData": "dice/d8/3.png",
               "type": "asset"
             },
-            "d8": {
-              "iconData": "dice/d8.png",
+            "d8-4": {
+              "iconData": "dice/d8/4.png",
               "type": "asset"
             },
-            "d10": {
-              "iconData": "dice/d10.png",
+            "d8-5": {
+              "iconData": "dice/d8/5.png",
               "type": "asset"
             },
-            "d12": {
-              "iconData": "dice/d12.png",
+            "d8-6": {
+              "iconData": "dice/d8/6.png",
               "type": "asset"
             },
-            "d20": {
-              "iconData": "dice/d20.png",
+            "d8-7": {
+              "iconData": "dice/d8/7.png",
               "type": "asset"
             },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d8-8": {
+              "iconData": "dice/d8/8.png",
               "type": "asset"
             }
           }
@@ -297,38 +249,46 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 10",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d10-1": {
+              "iconData": "dice/d10/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
+            "d10-2": {
+              "iconData": "dice/d10/2.png",
               "type": "asset"
             },
-            "d6": {
-              "iconData": "dice/d6.png",
+            "d10-3": {
+              "iconData": "dice/d10/3.png",
               "type": "asset"
             },
-            "d8": {
-              "iconData": "dice/d8.png",
+            "d10-4": {
+              "iconData": "dice/d10/4.png",
               "type": "asset"
             },
-            "d10": {
-              "iconData": "dice/d10.png",
+            "d10-5": {
+              "iconData": "dice/d10/5.png",
               "type": "asset"
             },
-            "d12": {
-              "iconData": "dice/d12.png",
+            "d10-6": {
+              "iconData": "dice/d10/6.png",
               "type": "asset"
             },
-            "d20": {
-              "iconData": "dice/d20.png",
+            "d10-7": {
+              "iconData": "dice/d10/7.png",
               "type": "asset"
             },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d10-8": {
+              "iconData": "dice/d10/8.png",
+              "type": "asset"
+            },
+            "d10-9": {
+              "iconData": "dice/d10/9.png",
+              "type": "asset"
+            },
+            "d10-10": {
+              "iconData": "dice/d10/10.png",
               "type": "asset"
             }
           }
@@ -343,38 +303,54 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 12",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d12-1": {
+              "iconData": "dice/d12/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
+            "d12-2": {
+              "iconData": "dice/d12/2.png",
               "type": "asset"
             },
-            "d6": {
-              "iconData": "dice/d6.png",
+            "d12-3": {
+              "iconData": "dice/d12/3.png",
               "type": "asset"
             },
-            "d8": {
-              "iconData": "dice/d8.png",
+            "d12-4": {
+              "iconData": "dice/d12/4.png",
               "type": "asset"
             },
-            "d10": {
-              "iconData": "dice/d10.png",
+            "d12-5": {
+              "iconData": "dice/d12/5.png",
               "type": "asset"
             },
-            "d12": {
-              "iconData": "dice/d12.png",
+            "d12-6": {
+              "iconData": "dice/d12/6.png",
               "type": "asset"
             },
-            "d20": {
-              "iconData": "dice/d20.png",
+            "d12-7": {
+              "iconData": "dice/d12/7.png",
               "type": "asset"
             },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d12-8": {
+              "iconData": "dice/d12/8.png",
+              "type": "asset"
+            },
+            "d12-9": {
+              "iconData": "dice/d12/9.png",
+              "type": "asset"
+            },
+            "d12-10": {
+              "iconData": "dice/d12/10.png",
+              "type": "asset"
+            },
+            "d12-11": {
+              "iconData": "dice/d12/11.png",
+              "type": "asset"
+            },
+            "d12-12": {
+              "iconData": "dice/d12/12.png",
               "type": "asset"
             }
           }
@@ -389,38 +365,86 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 20",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
+            "d20-1": {
+              "iconData": "dice/d20/1.png",
               "type": "asset"
             },
-            "d4": {
-              "iconData": "dice/d4.png",
+            "d20-2": {
+              "iconData": "dice/d20/2.png",
               "type": "asset"
             },
-            "d6": {
-              "iconData": "dice/d6.png",
+            "d20-3": {
+              "iconData": "dice/d20/3.png",
               "type": "asset"
             },
-            "d8": {
-              "iconData": "dice/d8.png",
+            "d20-4": {
+              "iconData": "dice/d20/4.png",
               "type": "asset"
             },
-            "d10": {
-              "iconData": "dice/d10.png",
+            "d20-5": {
+              "iconData": "dice/d20/5.png",
               "type": "asset"
             },
-            "d12": {
-              "iconData": "dice/d12.png",
+            "d20-6": {
+              "iconData": "dice/d20/6.png",
               "type": "asset"
             },
-            "d20": {
-              "iconData": "dice/d20.png",
+            "d20-7": {
+              "iconData": "dice/d20/7.png",
               "type": "asset"
             },
-            "d100": {
-              "iconData": "dice/d100.png",
+            "d20-8": {
+              "iconData": "dice/d20/8.png",
+              "type": "asset"
+            },
+            "d20-9": {
+              "iconData": "dice/d20/9.png",
+              "type": "asset"
+            },
+            "d20-10": {
+              "iconData": "dice/d20/10.png",
+              "type": "asset"
+            },
+            "d20-11": {
+              "iconData": "dice/d20/11.png",
+              "type": "asset"
+            },
+            "d20-12": {
+              "iconData": "dice/d20/12.png",
+              "type": "asset"
+            },
+            "d20-13": {
+              "iconData": "dice/d20/13.png",
+              "type": "asset"
+            },
+            "d20-14": {
+              "iconData": "dice/d20/14.png",
+              "type": "asset"
+            },
+            "d20-15": {
+              "iconData": "dice/d20/15.png",
+              "type": "asset"
+            },
+            "d20-16": {
+              "iconData": "dice/d20/16.png",
+              "type": "asset"
+            },
+            "d20-17": {
+              "iconData": "dice/d20/17.png",
+              "type": "asset"
+            },
+            "d20-18": {
+              "iconData": "dice/d20/18.png",
+              "type": "asset"
+            },
+            "d20-19": {
+              "iconData": "dice/d20/19.png",
+              "type": "asset"
+            },
+            "d20-20": {
+              "iconData": "dice/d20/20.png",
               "type": "asset"
             }
           }
@@ -435,36 +459,8 @@
         "showWhenEmpty": true,
         "subtitle": "Rolls 1 to 100",
         "displayConfig": {
-          "iconField": "die",
+          "iconField": "face",
           "iconMappings": {
-            "d2": {
-              "iconData": "dice/d2.png",
-              "type": "asset"
-            },
-            "d4": {
-              "iconData": "dice/d4.png",
-              "type": "asset"
-            },
-            "d6": {
-              "iconData": "dice/d6.png",
-              "type": "asset"
-            },
-            "d8": {
-              "iconData": "dice/d8.png",
-              "type": "asset"
-            },
-            "d10": {
-              "iconData": "dice/d10.png",
-              "type": "asset"
-            },
-            "d12": {
-              "iconData": "dice/d12.png",
-              "type": "asset"
-            },
-            "d20": {
-              "iconData": "dice/d20.png",
-              "type": "asset"
-            },
             "d100": {
               "iconData": "dice/d100.png",
               "type": "asset"
@@ -472,15 +468,6 @@
           }
         },
         "showGroupIcon": true
-      }
-    ],
-    "gameSpecificSections": [
-      {
-        "id": "credits",
-        "displayName": "Credits",
-        "type": "text",
-        "content": "Dice art from game-icons.net by Delapouite and Skoll, licensed CC BY 3.0 and recoloured. The d100 pair is built from two copies of Skoll's d10.",
-        "position": "footer"
       }
     ],
     "customLabels": {
