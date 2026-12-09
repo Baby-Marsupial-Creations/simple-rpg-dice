@@ -1,9 +1,6 @@
 CONTENT DISPLAY PERMISSION
-Version 3
 
-GitHub owner: Baby-Marsupial-Creations
-
-The GitHub user or organization named above, which owns this repository ("the Creator"), hereby grants Assemble Randomizer ("the App") a non-exclusive, worldwide, royalty-free, and sublicensable license to reproduce, publicly display, publicly perform, and distribute the content contained in this repository through the App's interface.
+The owner of this repository ("the Creator") hereby grants Assemble Randomizer ("the App") a non-exclusive, worldwide, royalty-free, and sublicensable license to reproduce, publicly display, publicly perform, and distribute the content contained in this repository through the App's interface.
 
 SCOPE OF PERMISSION
 
