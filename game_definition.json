@@ -485,7 +485,8 @@
         "displayName": "Credits",
         "type": "text",
         "content": "Dice art from the Hi Res Dice Pack by Chequered Ink, dedicated to the public domain under CC0.",
-        "position": "footer"
+        "position": "footer",
+        "subtitle": "Dice art from the Hi Res Dice Pack by Chequered Ink, dedicated to the public domain under CC0."
       }
     ]
   },
