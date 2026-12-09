@@ -478,7 +478,16 @@
       "sectionStyle": "card",
       "showSectionIcons": true,
       "compactMode": false
-    }
+    },
+    "gameSpecificSections": [
+      {
+        "id": "credits",
+        "displayName": "Credits",
+        "type": "text",
+        "content": "Dice art from the Hi Res Dice Pack by Chequered Ink, dedicated to the public domain under CC0.",
+        "position": "footer"
+      }
+    ]
   },
   "description": "Rolls a full set of RPG dice (d2, d4, d6, d8, d10, d12, d20 and d100) every time you assemble."
 }

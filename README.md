@@ -14,4 +14,7 @@ Each die is its own element type, and each face is an item in that type (the d10
 
 ## Art
 
-Each face of the d2 to d20 has its own image (`dice/<die>/<face>.png`), so a result shows the face that was rolled. The d100 has one image, a percentile pair of d10s (`dice/d100.png`), with the roll shown as text: 100 face images would make the game's first open much slower. The images are simple die shapes with the number, drawn for this game; no third-party art is used.
+The dice are the green set from the [Hi Res Dice Pack](https://ci.itch.io/hi-res-dice-pack) by Chequered Ink, dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). They were scaled to 128 px.
+
+- The d2 to d20 have one image per face (`dice/<die>/<face>.png`), so a result shows the face that was rolled. A d10 roll of 10 shows the 0 face, as a real d10 reads.
+- The d100 has one image, a percentile pair of d10s showing 00 and 0 (`dice/d100.png`), with the roll shown as text: 100 face images would make the game's first open much slower.
